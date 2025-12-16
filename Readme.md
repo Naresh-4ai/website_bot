@@ -1,12 +1,3 @@
-Great 👍
-Here is the **updated, final `README.md`**, tailored **exactly** to your repository:
-
-👉 **Repo:** [https://github.com/Naresh-4ai/website_bot](https://github.com/Naresh-4ai/website_bot)
-
-You can **replace your current README** with this.
-
----
-
 # ☕ ChaiDocs AI – Website Bot
 
 An **AI-powered documentation assistant** that answers questions **only from ChaiCode Docs**, explained in the friendly **Chai aur Code** teaching style.
