@@ -1,0 +1,6 @@
+openai
+langgraph
+pydantic
+python-dotenv
+typing-extensions
+streamlit
